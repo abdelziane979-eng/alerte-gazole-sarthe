@@ -11,7 +11,7 @@
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
     "cp": "72650",
     "etat": "dispo",
-    "prix": 2.109
+    "prix": 2.105
   },
   "72100013": {
     "ville": "Le Mans",
@@ -39,7 +39,7 @@
     "adresse": "LE SOLEIL",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.976
+    "prix": 1.964
   },
   "72100012": {
     "ville": "Le Mans",
@@ -60,14 +60,14 @@
     "adresse": "44 Rue de Bonnétable",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 2.148
+    "prix": 2.153
   },
   "72130006": {
     "ville": "Fresnay-sur-Sarthe",
     "adresse": "6 AVENUE DIVISION LECLERC",
     "cp": "72130",
     "etat": "dispo",
-    "prix": 1.98
+    "prix": 1.988
   },
   "72190004": {
     "ville": "Sargé-lès-le-Mans",
@@ -75,6 +75,13 @@
     "cp": "72190",
     "etat": "dispo",
     "prix": 2.25
+  },
+  "72470004": {
+    "ville": "Champagné",
+    "adresse": "RN 23 - LES FOSSES",
+    "cp": "72470",
+    "etat": "temp",
+    "prix": null
   },
   "72550002": {
     "ville": "Chaufour-Notre-Dame",
@@ -102,28 +109,28 @@
     "adresse": "7 Avenue Charles de Gaulle",
     "cp": "72120",
     "etat": "dispo",
-    "prix": 1.997
+    "prix": 1.965
   },
   "72100004": {
     "ville": "Le Mans",
     "adresse": "AVENUE FELIX GENESLAY",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 2.103
+    "prix": 2.099
   },
   "72350001": {
     "ville": "Brûlon",
     "adresse": "ROUTE DE SILLE",
     "cp": "72350",
     "etat": "dispo",
-    "prix": 1.98
+    "prix": 1.988
   },
   "72300009": {
     "ville": "Sablé-sur-Sarthe",
     "adresse": "LE PETIT ERABLE, ROUTE DE LAVAL",
     "cp": "72300",
     "etat": "dispo",
-    "prix": 1.923
+    "prix": 1.912
   },
   "72301001": {
     "ville": "Solesmes",
@@ -136,7 +143,7 @@
     "ville": "Le Mans",
     "adresse": "162, AVENUE BOLLEE",
     "cp": "72000",
-    "etat": "temp",
+    "etat": null,
     "prix": null
   },
   "72100014": {
