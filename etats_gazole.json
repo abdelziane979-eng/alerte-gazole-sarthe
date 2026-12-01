@@ -18,7 +18,7 @@
     "adresse": "RN 23 - AERODROME",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.96
+    "prix": 1.958
   },
   "72000019": {
     "ville": "Le Mans",
@@ -32,7 +32,7 @@
     "adresse": "ROUTE DE LAVAL",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.94
+    "prix": 1.948
   },
   "72220002": {
     "ville": "Écommoy",
@@ -46,7 +46,7 @@
     "adresse": "146 AVENUE DU DR JEAN MAC",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.94
+    "prix": 1.948
   },
   "72440002": {
     "ville": "Bouloire",
@@ -76,13 +76,6 @@
     "etat": "dispo",
     "prix": 2.25
   },
-  "72470004": {
-    "ville": "Champagné",
-    "adresse": "RN 23 - LES FOSSES",
-    "cp": "72470",
-    "etat": "dispo",
-    "prix": 1.94
-  },
   "72550002": {
     "ville": "Chaufour-Notre-Dame",
     "adresse": "RELAIS DE LA COLOMBERIE LA GROIE RD357",
@@ -95,7 +88,7 @@
     "adresse": "GARE DE PEAGE MARESCHE A28",
     "cp": "72170",
     "etat": "dispo",
-    "prix": 1.98
+    "prix": 1.988
   },
   "72220001": {
     "ville": "Écommoy",
@@ -143,15 +136,15 @@
     "ville": "Le Mans",
     "adresse": "162, AVENUE BOLLEE",
     "cp": "72000",
-    "etat": "dispo",
-    "prix": 1.94
+    "etat": "temp",
+    "prix": null
   },
   "72100014": {
     "ville": "Le Mans",
     "adresse": "110 -112 BLD DEMORIEUX",
     "cp": "72100",
-    "etat": "dispo",
-    "prix": 1.94
+    "etat": "temp",
+    "prix": null
   },
   "72310002": {
     "ville": "Bessé-sur-Braye",
