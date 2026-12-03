@@ -11,21 +11,21 @@
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
     "cp": "72650",
     "etat": "dispo",
-    "prix": 2.105
+    "prix": 2.107
   },
   "72100013": {
     "ville": "Le Mans",
     "adresse": "RN 23 - AERODROME",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.965
+    "prix": 1.969
   },
   "72000019": {
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.961
+    "prix": 1.965
   },
   "72000021": {
     "ville": "Le Mans",
@@ -46,7 +46,7 @@
     "adresse": "146 AVENUE DU DR JEAN MAC",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.961
+    "prix": 1.965
   },
   "72440002": {
     "ville": "Bouloire",
@@ -60,7 +60,7 @@
     "adresse": "44 Rue de Bonnétable",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 2.152
+    "prix": 2.155
   },
   "72130006": {
     "ville": "Fresnay-sur-Sarthe",
@@ -88,7 +88,7 @@
     "adresse": "RELAIS DE LA COLOMBERIE LA GROIE RD357",
     "cp": "72550",
     "etat": "dispo",
-    "prix": 2.199
+    "prix": 2.11
   },
   "72170004": {
     "ville": "Maresché",
@@ -116,21 +116,21 @@
     "adresse": "AVENUE FELIX GENESLAY",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 2.104
+    "prix": 2.112
   },
   "72350001": {
     "ville": "Brûlon",
     "adresse": "ROUTE DE SILLE",
     "cp": "72350",
     "etat": "dispo",
-    "prix": 1.989
+    "prix": 1.994
   },
   "72300009": {
     "ville": "Sablé-sur-Sarthe",
     "adresse": "LE PETIT ERABLE, ROUTE DE LAVAL",
     "cp": "72300",
     "etat": "dispo",
-    "prix": 1.924
+    "prix": 1.942
   },
   "72301001": {
     "ville": "Solesmes",
@@ -144,14 +144,14 @@
     "adresse": "162, AVENUE BOLLEE",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.961
+    "prix": 1.965
   },
   "72100014": {
     "ville": "Le Mans",
     "adresse": "110 -112 BLD DEMORIEUX",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.961
+    "prix": 1.965
   },
   "72310002": {
     "ville": "Bessé-sur-Braye",
