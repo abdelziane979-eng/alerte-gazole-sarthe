@@ -11,7 +11,7 @@
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
     "cp": "72650",
     "etat": "dispo",
-    "prix": 2.107
+    "prix": 2.109
   },
   "72100013": {
     "ville": "Le Mans",
@@ -25,14 +25,14 @@
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.965
+    "prix": 1.969
   },
   "72000021": {
     "ville": "Le Mans",
     "adresse": "ROUTE DE LAVAL",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.969
+    "prix": 1.979
   },
   "72220002": {
     "ville": "Écommoy",
@@ -46,7 +46,7 @@
     "adresse": "146 AVENUE DU DR JEAN MAC",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.965
+    "prix": 1.969
   },
   "72440002": {
     "ville": "Bouloire",
@@ -80,8 +80,8 @@
     "ville": "Champagné",
     "adresse": "RN 23 - LES FOSSES",
     "cp": "72470",
-    "etat": "temp",
-    "prix": null
+    "etat": "dispo",
+    "prix": 1.969
   },
   "72550002": {
     "ville": "Chaufour-Notre-Dame",
@@ -102,7 +102,7 @@
     "adresse": "CENTRE COMMERCIAL LE BELINOIS",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.975
+    "prix": 1.989
   },
   "72120003": {
     "ville": "Saint-Calais",
@@ -130,7 +130,7 @@
     "adresse": "LE PETIT ERABLE, ROUTE DE LAVAL",
     "cp": "72300",
     "etat": "dispo",
-    "prix": 1.942
+    "prix": 1.941
   },
   "72301001": {
     "ville": "Solesmes",
@@ -144,14 +144,14 @@
     "adresse": "162, AVENUE BOLLEE",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.965
+    "prix": 1.969
   },
   "72100014": {
     "ville": "Le Mans",
     "adresse": "110 -112 BLD DEMORIEUX",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.965
+    "prix": 1.969
   },
   "72310002": {
     "ville": "Bessé-sur-Braye",
