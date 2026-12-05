@@ -11,7 +11,7 @@
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
     "cp": "72650",
     "etat": "dispo",
-    "prix": 2.109
+    "prix": 2.107
   },
   "72100013": {
     "ville": "Le Mans",
@@ -24,7 +24,7 @@
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "temp",
+    "etat": null,
     "prix": null
   },
   "72000021": {
@@ -39,7 +39,7 @@
     "adresse": "LE SOLEIL",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.965
+    "prix": 1.98
   },
   "72100012": {
     "ville": "Le Mans",
@@ -116,7 +116,7 @@
     "adresse": "AVENUE FELIX GENESLAY",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 2.112
+    "prix": 2.105
   },
   "72350001": {
     "ville": "Brûlon",
