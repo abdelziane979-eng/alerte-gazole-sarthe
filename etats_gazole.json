@@ -130,7 +130,7 @@
     "adresse": "LE PETIT ERABLE, ROUTE DE LAVAL",
     "cp": "72300",
     "etat": "dispo",
-    "prix": 1.941
+    "prix": 1.943
   },
   "72301001": {
     "ville": "Solesmes",
@@ -150,8 +150,8 @@
     "ville": "Le Mans",
     "adresse": "110 -112 BLD DEMORIEUX",
     "cp": "72100",
-    "etat": "temp",
-    "prix": null
+    "etat": "dispo",
+    "prix": 1.969
   },
   "72310002": {
     "ville": "Bessé-sur-Braye",
