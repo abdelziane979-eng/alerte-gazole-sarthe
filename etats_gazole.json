@@ -11,7 +11,7 @@
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
     "cp": "72650",
     "etat": "dispo",
-    "prix": 2.107
+    "prix": 2.101
   },
   "72100013": {
     "ville": "Le Mans",
@@ -24,8 +24,8 @@
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "temp",
-    "prix": null
+    "etat": "dispo",
+    "prix": 1.976
   },
   "72000021": {
     "ville": "Le Mans",
@@ -39,7 +39,7 @@
     "adresse": "LE SOLEIL",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.98
+    "prix": 1.976
   },
   "72100012": {
     "ville": "Le Mans",
@@ -53,14 +53,14 @@
     "adresse": "1 Rue Nationale",
     "cp": "72440",
     "etat": "dispo",
-    "prix": 1.989
+    "prix": 1.986
   },
   "72000010": {
     "ville": "Le Mans",
     "adresse": "44 Rue de Bonnétable",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 2.156
+    "prix": 2.155
   },
   "72130006": {
     "ville": "Fresnay-sur-Sarthe",
@@ -108,8 +108,8 @@
     "ville": "Saint-Calais",
     "adresse": "7 Avenue Charles de Gaulle",
     "cp": "72120",
-    "etat": "dispo",
-    "prix": 1.966
+    "etat": "temp",
+    "prix": null
   },
   "72100004": {
     "ville": "Le Mans",
@@ -123,14 +123,14 @@
     "adresse": "ROUTE DE SILLE",
     "cp": "72350",
     "etat": "dispo",
-    "prix": 1.994
+    "prix": 1.991
   },
   "72300009": {
     "ville": "Sablé-sur-Sarthe",
     "adresse": "LE PETIT ERABLE, ROUTE DE LAVAL",
     "cp": "72300",
     "etat": "dispo",
-    "prix": 1.943
+    "prix": 1.966
   },
   "72301001": {
     "ville": "Solesmes",
