@@ -24,8 +24,8 @@
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "dispo",
-    "prix": 1.976
+    "etat": "temp",
+    "prix": null
   },
   "72000021": {
     "ville": "Le Mans",
@@ -67,7 +67,7 @@
     "adresse": "6 AVENUE DIVISION LECLERC",
     "cp": "72130",
     "etat": "dispo",
-    "prix": 1.989
+    "prix": 1.986
   },
   "72190004": {
     "ville": "Sargé-lès-le-Mans",
@@ -108,8 +108,8 @@
     "ville": "Saint-Calais",
     "adresse": "7 Avenue Charles de Gaulle",
     "cp": "72120",
-    "etat": "temp",
-    "prix": null
+    "etat": "dispo",
+    "prix": 1.963
   },
   "72100004": {
     "ville": "Le Mans",
