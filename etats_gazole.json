@@ -24,15 +24,15 @@
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "temp",
-    "prix": null
+    "etat": "dispo",
+    "prix": 1.929
   },
   "72000021": {
     "ville": "Le Mans",
     "adresse": "ROUTE DE LAVAL",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.976
+    "prix": 1.929
   },
   "72220002": {
     "ville": "Écommoy",
