@@ -4,7 +4,7 @@
     "adresse": "A11 - AIRE SARTHE SARGE LE MANS SUD",
     "cp": "72190",
     "etat": "dispo",
-    "prix": 2.196
+    "prix": 2.181
   },
   "72650002": {
     "ville": "Trangé",
@@ -18,13 +18,13 @@
     "adresse": "RN 23 - AERODROME",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.961
+    "prix": 1.943
   },
   "72000019": {
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "temp",
+    "etat": null,
     "prix": null
   },
   "72000021": {
@@ -32,21 +32,21 @@
     "adresse": "ROUTE DE LAVAL",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.963
+    "prix": 1.96
   },
   "72220002": {
     "ville": "Écommoy",
     "adresse": "LE SOLEIL",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.982
+    "prix": 1.958
   },
   "72100012": {
     "ville": "Le Mans",
     "adresse": "146 AVENUE DU DR JEAN MAC",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.932
+    "prix": 1.929
   },
   "72440002": {
     "ville": "Bouloire",
@@ -67,21 +67,21 @@
     "adresse": "6 AVENUE DIVISION LECLERC",
     "cp": "72130",
     "etat": "dispo",
-    "prix": 1.986
+    "prix": 1.933
   },
   "72190004": {
     "ville": "Sargé-lès-le-Mans",
     "adresse": "A11-AIRE SARTHE SARGE LE MANS NORD",
     "cp": "72190",
     "etat": "dispo",
-    "prix": 2.24
+    "prix": 2.225
   },
   "72470004": {
     "ville": "Champagné",
     "adresse": "RN 23 - LES FOSSES",
     "cp": "72470",
     "etat": "dispo",
-    "prix": 1.936
+    "prix": 1.933
   },
   "72550002": {
     "ville": "Chaufour-Notre-Dame",
@@ -95,28 +95,28 @@
     "adresse": "GARE DE PEAGE MARESCHE A28",
     "cp": "72170",
     "etat": "dispo",
-    "prix": 1.986
+    "prix": 1.933
   },
   "72220001": {
     "ville": "Écommoy",
     "adresse": "CENTRE COMMERCIAL LE BELINOIS",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.999
+    "prix": 1.959
   },
   "72120003": {
     "ville": "Saint-Calais",
     "adresse": "7 Avenue Charles de Gaulle",
     "cp": "72120",
     "etat": "dispo",
-    "prix": 1.963
+    "prix": 1.923
   },
   "72100004": {
     "ville": "Le Mans",
     "adresse": "AVENUE FELIX GENESLAY",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 2.084
+    "prix": 2.072
   },
   "72350001": {
     "ville": "Brûlon",
@@ -144,14 +144,14 @@
     "adresse": "162, AVENUE BOLLEE",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.932
+    "prix": 1.929
   },
   "72100014": {
     "ville": "Le Mans",
     "adresse": "110 -112 BLD DEMORIEUX",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.932
+    "prix": 1.929
   },
   "72310002": {
     "ville": "Bessé-sur-Braye",
