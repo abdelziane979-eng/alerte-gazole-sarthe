@@ -45,15 +45,15 @@
     "ville": "Le Mans",
     "adresse": "146 AVENUE DU DR JEAN MAC",
     "cp": "72100",
-    "etat": "dispo",
-    "prix": 1.929
+    "etat": "temp",
+    "prix": null
   },
   "72440002": {
     "ville": "Bouloire",
     "adresse": "1 Rue Nationale",
     "cp": "72440",
     "etat": "dispo",
-    "prix": 1.946
+    "prix": 1.943
   },
   "72000010": {
     "ville": "Le Mans",
