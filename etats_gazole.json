@@ -4,28 +4,28 @@
     "adresse": "A11 - AIRE SARTHE SARGE LE MANS SUD",
     "cp": "72190",
     "etat": "dispo",
-    "prix": 2.181
+    "prix": 2.166
   },
   "72650002": {
     "ville": "Trangé",
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
     "cp": "72650",
     "etat": "dispo",
-    "prix": 2.046
+    "prix": 2.016
   },
   "72100013": {
     "ville": "Le Mans",
     "adresse": "RN 23 - AERODROME",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.889
+    "prix": 1.869
   },
   "72000019": {
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "temp",
-    "prix": null
+    "etat": "dispo",
+    "prix": 1.839
   },
   "72000021": {
     "ville": "Le Mans",
@@ -39,14 +39,14 @@
     "adresse": "LE SOLEIL",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.929
+    "prix": 1.919
   },
   "72100012": {
     "ville": "Le Mans",
     "adresse": "146 AVENUE DU DR JEAN MAC",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.889
+    "prix": 1.869
   },
   "72440002": {
     "ville": "Bouloire",
@@ -60,28 +60,28 @@
     "adresse": "44 Rue de Bonnétable",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 2.06
+    "prix": 2.047
   },
   "72130006": {
     "ville": "Fresnay-sur-Sarthe",
     "adresse": "6 AVENUE DIVISION LECLERC",
     "cp": "72130",
     "etat": "dispo",
-    "prix": 1.939
+    "prix": 1.889
   },
   "72190004": {
     "ville": "Sargé-lès-le-Mans",
     "adresse": "A11-AIRE SARTHE SARGE LE MANS NORD",
     "cp": "72190",
     "etat": "dispo",
-    "prix": 2.225
+    "prix": 2.21
   },
   "72470004": {
     "ville": "Champagné",
     "adresse": "RN 23 - LES FOSSES",
     "cp": "72470",
     "etat": "dispo",
-    "prix": 1.889
+    "prix": 1.869
   },
   "72550002": {
     "ville": "Chaufour-Notre-Dame",
@@ -95,7 +95,7 @@
     "adresse": "GARE DE PEAGE MARESCHE A28",
     "cp": "72170",
     "etat": "dispo",
-    "prix": 1.939
+    "prix": 1.889
   },
   "72220001": {
     "ville": "Écommoy",
@@ -109,7 +109,7 @@
     "adresse": "7 Avenue Charles de Gaulle",
     "cp": "72120",
     "etat": "dispo",
-    "prix": 1.929
+    "prix": 1.879
   },
   "72100004": {
     "ville": "Le Mans",
@@ -130,7 +130,7 @@
     "adresse": "LE PETIT ERABLE, ROUTE DE LAVAL",
     "cp": "72300",
     "etat": "dispo",
-    "prix": 1.869
+    "prix": 1.849
   },
   "72301001": {
     "ville": "Solesmes",
@@ -144,14 +144,14 @@
     "adresse": "162, AVENUE BOLLEE",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.889
+    "prix": 1.88
   },
   "72100014": {
     "ville": "Le Mans",
     "adresse": "110 -112 BLD DEMORIEUX",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.889
+    "prix": 1.88
   },
   "72310002": {
     "ville": "Bessé-sur-Braye",
