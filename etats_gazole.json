@@ -39,7 +39,7 @@
     "adresse": "LE SOLEIL",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.919
+    "prix": 1.889
   },
   "72100012": {
     "ville": "Le Mans",
@@ -60,7 +60,7 @@
     "adresse": "44 Rue de Bonnétable",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 2.047
+    "prix": 2.051
   },
   "72130006": {
     "ville": "Fresnay-sur-Sarthe",
@@ -130,7 +130,7 @@
     "adresse": "LE PETIT ERABLE, ROUTE DE LAVAL",
     "cp": "72300",
     "etat": "dispo",
-    "prix": 1.849
+    "prix": 1.829
   },
   "72301001": {
     "ville": "Solesmes",
