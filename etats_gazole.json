@@ -24,8 +24,8 @@
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "dispo",
-    "prix": 1.829
+    "etat": "temp",
+    "prix": null
   },
   "72000021": {
     "ville": "Le Mans",
@@ -116,7 +116,7 @@
     "adresse": "AVENUE FELIX GENESLAY",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.999
+    "prix": 1.989
   },
   "72350001": {
     "ville": "Brûlon",
