@@ -11,7 +11,7 @@
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
     "cp": "72650",
     "etat": "dispo",
-    "prix": 1.996
+    "prix": 1.999
   },
   "72100013": {
     "ville": "Le Mans",
@@ -39,7 +39,7 @@
     "adresse": "LE SOLEIL",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.849
+    "prix": 1.853
   },
   "72100012": {
     "ville": "Le Mans",
@@ -53,7 +53,7 @@
     "adresse": "1 Rue Nationale",
     "cp": "72440",
     "etat": "dispo",
-    "prix": 1.889
+    "prix": 1.893
   },
   "72000010": {
     "ville": "Le Mans",
@@ -109,7 +109,7 @@
     "adresse": "7 Avenue Charles de Gaulle",
     "cp": "72120",
     "etat": "dispo",
-    "prix": 1.879
+    "prix": 1.853
   },
   "72100004": {
     "ville": "Le Mans",
@@ -130,7 +130,7 @@
     "adresse": "LE PETIT ERABLE, ROUTE DE LAVAL",
     "cp": "72300",
     "etat": "dispo",
-    "prix": 1.789
+    "prix": 1.803
   },
   "72301001": {
     "ville": "Solesmes",
