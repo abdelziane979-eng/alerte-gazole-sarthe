@@ -24,8 +24,8 @@
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "dispo",
-    "prix": 1.849
+    "etat": "temp",
+    "prix": null
   },
   "72000021": {
     "ville": "Le Mans",
@@ -66,8 +66,8 @@
     "ville": "Fresnay-sur-Sarthe",
     "adresse": "6 AVENUE DIVISION LECLERC",
     "cp": "72130",
-    "etat": "temp",
-    "prix": null
+    "etat": "dispo",
+    "prix": 1.873
   },
   "72190004": {
     "ville": "Sargé-lès-le-Mans",
