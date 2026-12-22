@@ -24,8 +24,8 @@
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "temp",
-    "prix": null
+    "etat": "dispo",
+    "prix": 1.849
   },
   "72000021": {
     "ville": "Le Mans",
@@ -60,7 +60,7 @@
     "adresse": "44 Rue de Bonnétable",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 2.044
+    "prix": 2.047
   },
   "72130006": {
     "ville": "Fresnay-sur-Sarthe",
@@ -102,7 +102,7 @@
     "adresse": "CENTRE COMMERCIAL LE BELINOIS",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.859
+    "prix": 1.849
   },
   "72120003": {
     "ville": "Saint-Calais",
@@ -116,7 +116,7 @@
     "adresse": "AVENUE FELIX GENESLAY",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.989
+    "prix": 1.99
   },
   "72350001": {
     "ville": "Brûlon",
