@@ -24,8 +24,8 @@
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "temp",
-    "prix": null
+    "etat": "dispo",
+    "prix": 1.842
   },
   "72000021": {
     "ville": "Le Mans",
@@ -53,7 +53,7 @@
     "adresse": "1 Rue Nationale",
     "cp": "72440",
     "etat": "dispo",
-    "prix": 1.861
+    "prix": 1.852
   },
   "72000010": {
     "ville": "Le Mans",
