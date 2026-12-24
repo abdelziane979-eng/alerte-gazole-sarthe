@@ -4,7 +4,7 @@
     "adresse": "A11 - AIRE SARTHE SARGE LE MANS SUD",
     "cp": "72190",
     "etat": "dispo",
-    "prix": 2.25
+    "prix": 2.245
   },
   "72650002": {
     "ville": "Trangé",
@@ -18,7 +18,7 @@
     "adresse": "RN 23 - AERODROME",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.831
+    "prix": 1.842
   },
   "72000019": {
     "ville": "Le Mans",
@@ -81,7 +81,7 @@
     "adresse": "RN 23 - LES FOSSES",
     "cp": "72470",
     "etat": "dispo",
-    "prix": 1.848
+    "prix": 1.842
   },
   "72550002": {
     "ville": "Chaufour-Notre-Dame",
@@ -95,7 +95,7 @@
     "adresse": "GARE DE PEAGE MARESCHE A28",
     "cp": "72170",
     "etat": "dispo",
-    "prix": 1.871
+    "prix": 1.872
   },
   "72220001": {
     "ville": "Écommoy",
