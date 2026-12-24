@@ -39,7 +39,7 @@
     "adresse": "LE SOLEIL",
     "cp": "72220",
     "etat": "dispo",
-    "prix": 1.852
+    "prix": 1.842
   },
   "72100012": {
     "ville": "Le Mans",
@@ -60,14 +60,14 @@
     "adresse": "44 Rue de Bonnétable",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 2.047
+    "prix": 2.043
   },
   "72130006": {
     "ville": "Fresnay-sur-Sarthe",
     "adresse": "6 AVENUE DIVISION LECLERC",
     "cp": "72130",
     "etat": "dispo",
-    "prix": 1.871
+    "prix": 1.863
   },
   "72190004": {
     "ville": "Sargé-lès-le-Mans",
@@ -88,7 +88,7 @@
     "adresse": "RELAIS DE LA COLOMBERIE LA GROIE RD357",
     "cp": "72550",
     "etat": "dispo",
-    "prix": 2.08
+    "prix": 1.983
   },
   "72170004": {
     "ville": "Maresché",
@@ -109,7 +109,7 @@
     "adresse": "7 Avenue Charles de Gaulle",
     "cp": "72120",
     "etat": "dispo",
-    "prix": 1.851
+    "prix": 1.852
   },
   "72100004": {
     "ville": "Le Mans",
@@ -123,20 +123,20 @@
     "adresse": "ROUTE DE SILLE",
     "cp": "72350",
     "etat": "dispo",
-    "prix": 1.888
+    "prix": 1.889
   },
   "72300009": {
     "ville": "Sablé-sur-Sarthe",
     "adresse": "LE PETIT ERABLE, ROUTE DE LAVAL",
     "cp": "72300",
     "etat": "dispo",
-    "prix": 1.809
+    "prix": 1.826
   },
   "72301001": {
     "ville": "Solesmes",
     "adresse": "Avenue Jean Monnet",
     "cp": "72300",
-    "etat": "temp",
+    "etat": null,
     "prix": null
   },
   "72000020": {
