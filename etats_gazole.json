@@ -24,8 +24,8 @@
     "ville": "Le Mans",
     "adresse": "314 AV RHIN ET DANUBE",
     "cp": "72000",
-    "etat": "dispo",
-    "prix": 1.842
+    "etat": "temp",
+    "prix": null
   },
   "72000021": {
     "ville": "Le Mans",
@@ -38,8 +38,8 @@
     "ville": "Écommoy",
     "adresse": "LE SOLEIL",
     "cp": "72220",
-    "etat": "dispo",
-    "prix": 1.842
+    "etat": "temp",
+    "prix": null
   },
   "72100012": {
     "ville": "Le Mans",
