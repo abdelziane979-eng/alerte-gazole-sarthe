@@ -4,7 +4,7 @@
     "adresse": "A11 - AIRE SARTHE SARGE LE MANS SUD",
     "cp": "72190",
     "etat": "dispo",
-    "prix": 2.18
+    "prix": 2.15
   },
   "72650002": {
     "ville": "Trangé",
@@ -74,14 +74,14 @@
     "adresse": "A11-AIRE SARTHE SARGE LE MANS NORD",
     "cp": "72190",
     "etat": "dispo",
-    "prix": 2.226
+    "prix": 2.195
   },
   "72470004": {
     "ville": "Champagné",
     "adresse": "RN 23 - LES FOSSES",
     "cp": "72470",
     "etat": "dispo",
-    "prix": 1.865
+    "prix": 1.869
   },
   "72550002": {
     "ville": "Chaufour-Notre-Dame",
@@ -95,7 +95,7 @@
     "adresse": "GARE DE PEAGE MARESCHE A28",
     "cp": "72170",
     "etat": "dispo",
-    "prix": 1.879
+    "prix": 1.889
   },
   "72220001": {
     "ville": "Écommoy",
@@ -144,14 +144,14 @@
     "adresse": "162, AVENUE BOLLEE",
     "cp": "72000",
     "etat": "dispo",
-    "prix": 1.865
+    "prix": 1.869
   },
   "72100014": {
     "ville": "Le Mans",
     "adresse": "110 -112 BLD DEMORIEUX",
     "cp": "72100",
     "etat": "dispo",
-    "prix": 1.855
+    "prix": 1.869
   },
   "72310002": {
     "ville": "Bessé-sur-Braye",
