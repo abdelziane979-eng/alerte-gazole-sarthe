@@ -38,8 +38,8 @@
     "ville": "Écommoy",
     "adresse": "LE SOLEIL",
     "cp": "72220",
-    "etat": "dispo",
-    "prix": 1.849
+    "etat": "temp",
+    "prix": null
   },
   "72100012": {
     "ville": "Le Mans",
